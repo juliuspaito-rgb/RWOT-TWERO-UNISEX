@@ -1,0 +1,12 @@
+#intialize Git
+git init
+# add all file
+git add learning.html
+#commit changes
+git commit -m "Add HTML file"
+#create main branch
+git branch -M main
+#link to your GitHub repo (replace with your repo URL)
+git remote add origin https://github.com/juliuspaito-rgb/RWOT TWERO-UNISEX
+#push file to gitHub
+git push -u origin main
